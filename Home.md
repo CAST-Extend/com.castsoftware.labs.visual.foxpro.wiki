@@ -119,7 +119,7 @@ Source code Delivery instructions:
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio/AIP Console using a User Defined UA Job by Selecting Microsoft Power BI from the technology list.
+Analyze your delivered application source code in the CAST Management Studio/AIP Console using a User Defined UA Job by Selecting "Microsoft Visual FoxPro" from the technology list.
 
 <a name="checks"></a>
 ## Checks to be performed upon analysis
@@ -127,7 +127,7 @@ Analyze your delivered application source code in the CAST Management Studio/AIP
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
 
 1. Read the UA log
-See messages prefixed by [com.castsoftware.labs.power.bi]
+See messages prefixed by [com.castsoftware.labs.visual.foxpro]
 
 
 
