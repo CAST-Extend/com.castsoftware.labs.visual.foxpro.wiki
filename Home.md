@@ -156,7 +156,6 @@ This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
 ## List of links between custom objects
-## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 |useLink|Call_to_Dbase|FoxPro_Dbase|
