@@ -34,7 +34,6 @@ Extension is Compatible with AIP Console.
 
 Use Cases:
 1. Application Discovery
-2. Function Point
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -112,7 +111,10 @@ Source code Delivery instructions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| Microsoft Power BI Report Template| *.PBIT       | Mandatory   | 1 file per report  |
+| Visual FoxPro program| *.prg | Mandatory   | 1 file per program  |
+| Visual FoxPro form| *.sct| Mandatory   | 1 file   |
+| Visual FoxPro Class Library| *.vct| Mandatory   | 1 file   |
+| dBase II file| *.dbf| Mandatory   | 1 file   |
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -139,10 +141,16 @@ The following objects will be displayed in CAST Enlighten.
 
 |Object ID |Object Type   | Description |  
 | -------------| ------------- | ----------------- | 
-|4600004|Power_BI_Report|Power BI Report|
-|4600005|PowerBI_Datasource_SQL_Query|Power BI Datasource SQL Query|
-|4600006|Power_MQuery|Power M Query - for file with .m extension|
-|4600007|PowerBI_onlineDataset|If datasource to Power BI report is other than DB(Like JSON, Excel etc.|
+||4800005|FoxPro_Header|Foxpro Header Files|
+|4800007|FoxPro_Procedure|Foxpro Procedure|
+|4800008|FoxPro_Class|Foxpro Class|
+|4800009|FoxPro_Constructor|Foxpro Constructor|
+|4800010|FoxPro_Destructor|Foxpro Destructor|
+|4800011|FoxPro_Function|Foxpro Function|
+|4800012|FoxPro_Program|Foxpro Program|
+|4800013|FoxPro_Memo|FoxPro Memo|
+|4800016|FoxPro_Dbase|DBASE File|
+|4800015|Call_to_Dbase|Call to DBASE File|
 
 This translates to the following in CAST Enlighten: 
 
@@ -151,8 +159,13 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| useSelectLink| PowerBI_Datasource_SQL_Query  | Database Table/view|
-| useLink| PowerBI_Datasource_SQL_Query  | Database Table/view|
+|useLink|Call_to_Dbase|FoxPro_Dbase|
+|callLink|FoxPro_Program|FoxPro_Function|
+|callLink|FoxPro_Program|FoxPro_Procedure|
+|useInsertLink|FoxPro_Program|FoxPro_Dbase|
+|useSelectLink|FoxPro_Program|FoxPro_Dbase|
+|callLink|FoxPro_Procedure|FoxPro_Class|
+
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -166,8 +179,7 @@ none
 <a name="knownIssues"></a>
 # Known issues
 
-- If Power BI Report is generated using multiple Data sources, need to check PBIT file. Please contact the developer of extension.
-
+Transaction entry points are not defined.
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
