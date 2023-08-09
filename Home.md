@@ -168,7 +168,7 @@ This translates to the following in CAST Enlighten: 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Language Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.power.bi/main/Flow.JPG)
+Not available
 
 <a name="rules"></a>
 ## List of quality rules
